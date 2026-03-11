@@ -1,0 +1,43 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 実験結果・中間ファイル（大容量）
+results_*/
+cv_results_*/
+temp_cv_*/
+processed_combined_cache*/
+output/
+result_1st_fine-tuning/
+
+# モデルチェックポイント
+*.pth
+*.pt
+*.ckpt
+
+# ログファイル
+*.log
+
+# データセット（機密）
+dataset/
+json/cv_folds/
+json/fit1/
+
+# エディタ・IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
